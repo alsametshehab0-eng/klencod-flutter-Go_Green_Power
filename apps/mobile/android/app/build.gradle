@@ -1,0 +1,12 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'dev.flutter.flutter-gradle-plugin'
+}
+android {
+    namespace 'com.gogreen.power'
+    compileSdk flutter.compileSdkVersion
+    ndkVersion flutter.ndkVersion
+    defaultConfig { applicationId 'com.gogreen.power'; minSdk 23; targetSdk flutter.targetSdkVersion; versionCode 1; versionName '0.1.0' }
+}
+flutter { source '../..' }

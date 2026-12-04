@@ -1,0 +1,38 @@
+name: go_green_power
+description: Go Green Power field operations Android application
+publish_to: 'none'
+version: 0.1.0+1
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.8.1
+  dio: ^5.8.0+1
+  sqflite: ^2.4.2
+  flutter_secure_storage: ^9.2.4
+  connectivity_plus: ^6.1.3
+  rive: ^0.13.20
+  maplibre_gl: ^0.25.0
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  share_plus: ^10.1.4
+  workmanager: ^0.6.0
+  pdf: ^3.11.3
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  json_serializable: ^6.9.4
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/rive/
+    - assets/fonts/

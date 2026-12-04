@@ -1,0 +1,1 @@
+Flutter's Gradle plugin loader reads `flutter.sdk` from a locally generated `local.properties`. Flutter tooling creates this file and the Gradle wrapper when running `flutter pub get` / `flutter create` with the installed SDK. Do not commit machine-specific SDK paths.
